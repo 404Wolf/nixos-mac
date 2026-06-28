@@ -1,4 +1,25 @@
 {
+  system.defaults.CustomUserPreferences = {
+    # Suppress iCloud / Apple ID setup nags
+    "com.apple.SetupAssistant" = {
+      DidSeeCloudSetup = true;
+      DidSeeApplePaySetup = true;
+      DidSeeiCloudLoginForStorageServices = true;
+      LastSeenCloudProductVersion = "15.0";
+    };
+
+    # Disable Siri menu bar icon and voice trigger
+    "com.apple.Siri" = {
+      StatusMenuVisible = false;
+      VoiceTriggerUserEnabled = false;
+    };
+
+    # Prevent Tips app from auto-launching
+    "com.apple.tips" = {
+      AppShouldRun = false;
+    };
+  };
+
   system.defaults = {
     finder = {
       _FXShowPosixPathInTitle = false;
